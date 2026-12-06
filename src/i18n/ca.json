@@ -249,7 +249,7 @@
       {
         "id": "participate",
         "question": "Com començo o contacto?",
-        "answerHtml": "Obre <strong>KM0 Cloud</strong>, mira els <a href=\"/ca/pricing/\">preus</a>, escriu o uneix-te al <a href=\"#contact\">WhatsApp</a>. Les <a href=\"#community\">trobades</a> són opcionals."
+        "answerHtml": "Obre <strong>KM0 Cloud</strong>, mira els <a href=\"/ca/pricing/\">preus</a> o escriu-nos a <a href=\"#contact\">contacte</a>."
       },
       {
         "id": "support-languages",
@@ -295,7 +295,7 @@
   },
   "contact": {
     "heading": "Contacte",
-    "body": "Escriu o uneix-te al WhatsApp. Responem en castellà, català, anglès i alemany.",
+    "body": "Escriu-nos per correu. Responem en castellà, català, anglès i alemany.",
     "email": "hello@km0digital.com",
     "whatsappLabel": "Grup de WhatsApp",
     "whatsappHint": "Escaneja o prem per unir-te",

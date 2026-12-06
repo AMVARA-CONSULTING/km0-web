@@ -28,7 +28,7 @@ Do not send KM0 Cloud or Mail OIDC to realm `amvara`. That realm still exists fo
 
 - Custom Keycloak image: bcrypt verifier (imported mailbox hashes) plus event listener `km0-mail-access` (role `km0MailUser` for `@km0digital.com`).
 - Login + Account themes `km0digital` applied on realm km0digital (amvara3 `/data/keycloak/app/themes/km0digital`).
-- Cloud and Mail login still separate. Logout is not symmetric (Mail logout does not end Cloud; Cloud logout can end Mail session without kicking the Mail UI).
+- Mail mailbox UI is Keycloak-only (`force_sso` + auto SSO). Mail user logout ends the Keycloak SSO session (client `km0-mail-web`). Cloud logout still uses its own OIDC post-logout. App sessions remain separate (no full cross-app SLO). Mailcow admin/domainadmin stay on local `/admin` login.
 - Git (`git.amvara.de`) and Redmine (`redmine-gateway`) OIDC stay on realm `amvara`. Usual KM0 users have no Git/Redmine access until that is pointed at the right realm.
 
 Dex on amvara10 may still run. It is not the live Cloud issuer.

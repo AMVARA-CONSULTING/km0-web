@@ -46,7 +46,8 @@ export function footerNavColumns(locale: Locale, m: Messages): FooterNavColumn[]
         { id: 'guides', label: m.nav.guides, href: localeHref(locale, '/guides/') },
         { id: 'tutorials', label: m.nav.tutorials, href: localeHref(locale, '/tutorials/') },
         { id: 'blog', label: m.nav.blog, href: localeHref(locale, '/doc/') },
-        { id: 'meeting', label: m.nav.meeting, href: localeHref(locale, '/meeting/') },
+        // Soft-deleted FEAT-158: empty meetings (do not erase)
+        // { id: 'meeting', label: m.nav.meeting, href: localeHref(locale, '/meeting/') },
       ],
     },
     {
@@ -56,7 +57,8 @@ export function footerNavColumns(locale: Locale, m: Messages): FooterNavColumn[]
         { id: 'why', label: m.nav.vision, href: withHash(locale, 'why') },
         { id: 'presentation', label: m.nav.presentation, href: localeHref(locale, '/presentation/') },
         { id: 'faq', label: m.nav.faq, href: localeHref(locale, '/faq/') },
-        { id: 'community', label: m.nav.community, href: withHash(locale, 'community') },
+        // Soft-deleted FEAT-158: community hash (section hidden; do not erase)
+        // { id: 'community', label: m.nav.community, href: withHash(locale, 'community') },
         { id: 'contact', label: m.nav.contact, href: withHash(locale, 'contact') },
       ],
     },

@@ -6,7 +6,8 @@ import Services from '../components/Services.astro';
 import GuidesTeaser from '../components/GuidesTeaser.astro';
 import CloudUserStats from '../components/CloudUserStats.astro';
 import WhyKm0 from '../components/WhyKm0.astro';
-import Community from '../components/Community.astro';
+// Soft-deleted FEAT-158: empty meetings / community section (do not erase)
+// import Community from '../components/Community.astro';
 import Contact from '../components/Contact.astro';
 import Purpose from '../components/Purpose.astro';
 import Footer from '../components/Footer.astro';
@@ -36,7 +37,9 @@ const canonicalUrl =
     <GuidesTeaser locale={locale} messages={messages} />
     <WhyKm0 locale={locale} messages={messages} />
     <CloudUserStats locale={locale} messages={messages} variant="band" />
+    {/* Soft-deleted FEAT-158: empty meetings / community section (do not erase)
     <Community locale={locale} messages={messages} />
+    */}
     <Contact messages={messages} />
     <Purpose messages={messages} />
   </main>

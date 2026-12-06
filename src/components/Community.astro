@@ -10,7 +10,8 @@ interface Props {
 
 const { locale, messages: m } = Astro.props;
 /** Same group URL as Contact (do not invent a second invite). */
-const WHATSAPP_GROUP_URL = 'https://chat.whatsapp.com/DtU6nBk2KxXJhmZbW94nFs';
+// Soft-deleted FEAT-158: dead WhatsApp group (do not erase)
+// const WHATSAPP_GROUP_URL = 'https://chat.whatsapp.com/DtU6nBk2KxXJhmZbW94nFs';
 ---
 
 <section id="community" class="section-pad community" aria-labelledby="community-heading">
@@ -24,6 +25,7 @@ const WHATSAPP_GROUP_URL = 'https://chat.whatsapp.com/DtU6nBk2KxXJhmZbW94nFs';
         <a href={localeHref(locale, '/meeting/')} class="community__cta">
           {m.nav.meeting}
         </a>
+        {/* Soft-deleted FEAT-158: dead WhatsApp group (do not erase)
         <a
           href={WHATSAPP_GROUP_URL}
           class="community__link"
@@ -32,6 +34,7 @@ const WHATSAPP_GROUP_URL = 'https://chat.whatsapp.com/DtU6nBk2KxXJhmZbW94nFs';
         >
           {m.community.whatsappLink}
         </a>
+        */}
       </nav>
     </div>
   </div>

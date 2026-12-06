@@ -249,7 +249,7 @@
       {
         "id": "participate",
         "question": "How do I start or get in touch?",
-        "answerHtml": "Open <strong>KM0 Cloud</strong>, check <a href=\"/en/pricing/\">pricing</a>, write to us, or join <a href=\"#contact\">WhatsApp</a>. <a href=\"#community\">Meetings</a> are optional."
+        "answerHtml": "Open <strong>KM0 Cloud</strong>, check <a href=\"/en/pricing/\">pricing</a>, or write to us on the <a href=\"#contact\">contact</a> section."
       },
       {
         "id": "support-languages",
@@ -295,7 +295,7 @@
   },
   "contact": {
     "heading": "Contact",
-    "body": "Email or WhatsApp. We reply in Spanish, Catalan, English, and German.",
+    "body": "Email us. We reply in Spanish, Catalan, English, and German.",
     "email": "hello@km0digital.com",
     "whatsappLabel": "WhatsApp group",
     "whatsappHint": "Scan or tap to join",

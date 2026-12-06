@@ -249,7 +249,7 @@
       {
         "id": "participate",
         "question": "Wie starte ich oder nehme Kontakt auf?",
-        "answerHtml": "Öffne <strong>KM0 Cloud</strong>, sieh die <a href=\"/de/pricing/\">Preise</a>, schreib uns oder tritt <a href=\"#contact\">WhatsApp</a> bei. <a href=\"#community\">Treffen</a> sind optional."
+        "answerHtml": "Öffne <strong>KM0 Cloud</strong>, sieh die <a href=\"/de/pricing/\">Preise</a> oder schreib uns unter <a href=\"#contact\">Kontakt</a>."
       },
       {
         "id": "support-languages",
@@ -295,7 +295,7 @@
   },
   "contact": {
     "heading": "Kontakt",
-    "body": "E-Mail oder WhatsApp. Wir antworten auf Spanisch, Katalanisch, Englisch und Deutsch.",
+    "body": "Schreib uns per E-Mail. Wir antworten auf Spanisch, Katalanisch, Englisch und Deutsch.",
     "email": "hello@km0digital.com",
     "whatsappLabel": "WhatsApp-Gruppe",
     "whatsappHint": "Scannen oder tippen zum Beitreten",
